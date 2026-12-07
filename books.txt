@@ -1,0 +1,14 @@
+The catcher in the Rye|J.D. Salinger|available
+Pride and Prejudice|Jane Austen|available
+The Shining|Stephen King|available
+Frankenstein|Mary Shelly|available
+Crime and Punishment|Fyodor Dostoevsky|available
+The Animal Farm|George Orwell|available
+1948|George Orwell|available
+Jane Eyre|Charlotte Bronte|available
+Wuthering Heights|Emily Bronte|available
+Harry Potter|J.K. Rowling|available
+David Copperfield|Charles Dickens|available
+Matilda|Roald Dahl|available
+test|test1|available
+book|book1|borrowed
